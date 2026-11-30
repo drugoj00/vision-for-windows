@@ -16,13 +16,20 @@ Vision plays files, links, playlists and torrents (magnet and .torrent), includi
 
 ## Download
 
-**Version 2.0.** [Vision-Win-2.0.exe](https://github.com/drugoj00/vision-for-windows/releases/download/v2.0/Vision-Win-2.0.exe) · [Releases](https://github.com/drugoj00/vision-for-windows/releases)
+**Version 3.0.** [Vision-Win-3.0.exe](https://github.com/drugoj00/vision-for-windows/releases/download/v3.0/Vision-Win-3.0.exe) · [Releases](https://github.com/drugoj00/vision-for-windows/releases)
 
-SHA-256: `f249e0681ff6aeae2c51195aa070705d0cc82ca11670aa0d32c5f8cd1cbe2123`
+SHA-256: `d25d03510dd71ff00dacefd83e78a26bb0d44817dc079f658057b990e4abc441`
 
 The installer is not yet signed with a publisher certificate: Windows may show a SmartScreen warning ("Unknown publisher"). Press "More info", then "Run anyway". Administrator rights are not needed to install.
 
-## What's new in 2.0
+## What's new in 3.0
+
+- TV guide: what channels show now and next, from every open playlist plus your own addresses; matched by channel ID or name; refreshes every 12 hours
+- Detailed download card: up to 30 fields (speed, peers, share ratio, time left and more), a picker window for which ones to show, 13 shown by default; the same info appears when you hover the tray icon
+- Fixed: cache accounting - downloaded files were wrongly counted against the viewing-cache limit, which triggered an early auto-cleanup
+- Fixed: resuming after a restart for torrents added from a .torrent file - the file list and trackers used to disappear
+
+## What was new in 2.0
 
 - Playlist wizard: step-by-step adding for beginners (link, file, archive, clipboard, list of addresses); playlists from archives are added by themselves
 - Archives with playlists: ZIP, GZ, BZ2, XZ, TAR (also .tar.gz); read in memory, nothing is unpacked to disk
