@@ -16,13 +16,27 @@ Vision plays files, links, playlists and torrents (magnet and .torrent), includi
 
 ## Download
 
-**Version 3.0.** [Vision-Win-3.0.exe](https://github.com/drugoj00/vision-for-windows/releases/download/v3.0/Vision-Win-3.0.exe) · [Releases](https://github.com/drugoj00/vision-for-windows/releases)
+**Version 4.0.** [Vision-Win-4.0.exe](https://github.com/drugoj00/vision-for-windows/releases/download/v4.0/Vision-Win-4.0.exe) · [Releases](https://github.com/drugoj00/vision-for-windows/releases)
 
 SHA-256: `d25d03510dd71ff00dacefd83e78a26bb0d44817dc079f658057b990e4abc441`
 
 The installer is not yet signed with a publisher certificate: Windows may show a SmartScreen warning ("Unknown publisher"). Press "More info", then "Run anyway". Administrator rights are not needed to install.
 
-## What's new in 3.0
+## What's new in 4.0
+
+- Playlists open from 7z and RAR archives
+- The whole channel list can be checked, without the limit of 800
+- When a setting is expanded, its title moves to the top of the window
+- Clearer switches: on is filled, off is outlined
+
+**Fixed:**
+
+- An in-app update could erase the installed program
+- “Downloaded” appeared again after every restart
+- A playlist from a file could stop on a dead channel
+- The TV guide text was appended to the channel name
+
+## What was new in 3.0
 
 - TV guide: what channels show now and next, from every open playlist plus your own addresses; matched by channel ID or name; refreshes every 12 hours
 - Detailed download card: up to 30 fields (speed, peers, share ratio, time left and more), a picker window for which ones to show, 13 shown by default; the same info appears when you hover the tray icon
