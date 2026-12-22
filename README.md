@@ -16,13 +16,19 @@ Vision plays files, links, playlists and torrents (magnet and .torrent), includi
 
 ## Download
 
-**Version 4.0.** [Vision-Win-4.0.exe](https://github.com/drugoj00/vision-for-windows/releases/download/v4.0/Vision-Win-4.0.exe) · [Releases](https://github.com/drugoj00/vision-for-windows/releases)
+**Version 5.0.** [Vision-Win-5.0.exe](https://github.com/drugoj00/vision-for-windows/releases/download/v5.0/Vision-Win-5.0.exe) · [Releases](https://github.com/drugoj00/vision-for-windows/releases)
 
-SHA-256: `d25d03510dd71ff00dacefd83e78a26bb0d44817dc079f658057b990e4abc441`
+SHA-256: `99600cef0b260d56115bdaa0f571bbb638f2f8c5431da254a947eac8b304f73d`
 
 The installer is not yet signed with a publisher certificate: Windows may show a SmartScreen warning ("Unknown publisher"). Press "More info", then "Run anyway". Administrator rights are not needed to install.
 
-## What's new in 4.0
+## What's new in 5.0
+
+- Custom language: translate the interface into any language, including automatic translation
+- The translation can be exported to a file and imported back
+- Right-to-left languages are mirrored
+
+## What was new in 4.0
 
 - Playlists open from 7z and RAR archives
 - The whole channel list can be checked, without the limit of 800
@@ -77,12 +83,13 @@ The installer is not yet signed with a publisher certificate: Windows may show a
 - **Tray icon.** Runs in the background, starts with Windows, a single copy of the program.
 - **Browser extension** "Vision-open": sends a link to the program.
 - **Updates.** Check on GitHub, checksum verification, a "What's new" window, installation with a visible window.
+- **Custom language.** Settings → General → “Custom language…”: the interface can be translated into any language, automatically or from a file; the translation can be exported and imported back.
 
 ## Requirements and limits
 
 - Windows 10 (1809 or newer) or Windows 11, 64-bit; not from the Microsoft Store. The installer is not signed with a publisher certificate yet, so SmartScreen may warn
 - Internet is needed for torrents and IPTV
-- Archives with playlists: ZIP, GZ, BZ2, XZ, TAR; archives with a password, 7z and RAR are not supported
+- Archives with playlists: ZIP, 7z, RAR, GZ, BZ2, XZ, TAR; archives with a password are not supported
 - Face tracking looks for faces seen from the front (not in profile); the face must take at least 15% of the frame width. Camera recording is not cropped: tracking affects the view only
 - In countries where torrents are prohibited they are blocked until confirmation; the country is detected offline
 - In a window narrower than 900 px channels are shown in 3 columns
